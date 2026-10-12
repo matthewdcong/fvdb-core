@@ -45,7 +45,7 @@ namespace detail {
 
 static constexpr size_t kPageSize = 1u << 21;
 
-// Join the current compute streams across all devices.
+// Join the current compute streams using cached events shared across translation units.
 void mergeStreams();
 
 /// @brief Get the maximum shared memory per block optin for a given device
